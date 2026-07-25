@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "CanPath | One intelligent path from arrival to belonging",
-  description: "CanPath connects immigration progress, documents, settlement services and opportunity in one trusted newcomer journey.",
+  title: "CanPath | Newcomer journey product prototype",
+  description: "A synthetic CanPath prototype exploring transparent newcomer journey organization and fictional resource matching.",
   keywords: ["CanPath", "Canada immigration", "newcomer settlement", "immigration technology", "newcomer services", "Canadian AI"],
-  openGraph: { title: "CanPath", description: "Canada’s newcomer intelligence infrastructure.", type: "website" },
+  openGraph: { title: "CanPath prototype", description: "A synthetic newcomer journey and fictional resource-matching demonstration.", type: "website" },
   other: { "codex-preview": "development" },
   icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
 };

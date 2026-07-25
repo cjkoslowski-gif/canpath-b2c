@@ -56,7 +56,7 @@ export default function ResourceDemo() {
 
         <div className="referralNotice">
           <strong>No personal information is requested.</strong>
-          <span>This prototype uses only the fictional choices shown here. Nothing is submitted, stored or shared.</span>
+          <span>These selections stay in this browser session and are not sent to an application backend or persisted by this prototype.</span>
         </div>
 
         <div className="referralWorkspace">
@@ -66,7 +66,7 @@ export default function ResourceDemo() {
             <dl>
               <div><dt>Location</dt><dd>Fictional Ontario municipality</dd></div>
               <div><dt>Language</dt><dd>English</dd></div>
-              <div><dt>Data use</dt><dd>None</dd></div>
+              <div><dt>Selection storage</dt><dd>Not persisted</dd></div>
             </dl>
           </article>
 

@@ -24,7 +24,7 @@ CanPath is positioned as Canada’s newcomer intelligence infrastructure: one co
 ## Implementation notes
 
 - The current deliverable is a complete responsive marketing website and functional front-end foundation.
-- Calls to action currently use `partnerships@canpath.ca` as a placeholder. Confirm the production email and domain before launch.
+- No lead form or contact mailbox is connected. Confirm domain ownership, a monitored address, privacy notice and retention process before adding lead capture.
 - No personal information is collected by this front end.
 - The CanPath MVP, authentication, case tracking, document storage, AI assistant, partner routing and analytics should be integrated as separate application services.
 - CanPath must not be described as providing legal advice. Official government sources and qualified immigration professionals remain authoritative.
