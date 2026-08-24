@@ -50,3 +50,4 @@ Welcome Forward:
 - Warm cream `#FFF8EC`
 
 Prepared for Saksham Sharma, CTO — updated August 24, 2026.
+Deployment: Vercel production.
