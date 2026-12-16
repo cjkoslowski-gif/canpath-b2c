@@ -49,19 +49,19 @@ export default function ResourceDemo() {
     <section className="section referralDemo" id="fictional-referral" aria-labelledby="referral-title">
       <div className="shell">
         <div className="sectionHeading centered narrow">
-          <p className="kicker">Interactive product prototype</p>
+          <p className="kicker">Interactive product demonstration</p>
           <h2 id="referral-title">See one transparent resource match.</h2>
-          <p><strong>Synthetic demonstration:</strong> Amina, both municipalities and every resource shown below are fictional.</p>
+          <p><strong>Fictional example:</strong> Amina, both municipalities and every resource shown below are fictional.</p>
         </div>
 
         <div className="referralNotice">
           <strong>No personal information is requested.</strong>
-          <span>These selections stay in this browser session and are not sent to an application backend or persisted by this prototype.</span>
+          <span>These selections stay in this browser session and are not sent to an application backend or persisted by this demonstration.</span>
         </div>
 
         <div className="referralWorkspace">
-          <article className="syntheticProfile" aria-label="Synthetic newcomer profile">
-            <span className="prototypeLabel">Synthetic newcomer profile</span>
+          <article className="exampleProfile" aria-label="Fictional newcomer profile">
+            <span className="exampleLabel">Fictional newcomer profile</span>
             <div className="profileIdentity"><b>AK</b><div><h3>Amina K.</h3><p>Journey stage: Settle</p></div></div>
             <dl>
               <div><dt>Location</dt><dd>Fictional Ontario municipality</dd></div>
@@ -87,7 +87,7 @@ export default function ResourceDemo() {
 
         {showResult && (
           <article className="referralResult" aria-live="polite">
-            <span className="prototypeLabel">Fictional demonstration</span>
+            <span className="exampleLabel">Fictional demonstration</span>
             <h3 ref={resultHeading} tabIndex={-1}>{result.name}</h3>
             <div className="resultTags"><span>Free</span><span>{result.format}</span><span>Availability not checked</span></div>
             <p>{result.explanation}</p>

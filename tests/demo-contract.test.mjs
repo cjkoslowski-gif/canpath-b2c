@@ -15,8 +15,8 @@ test("contains four deterministic fictional resource outcomes", () => {
   assert.match(component, /fixed four-row catalogue/i);
 });
 
-test("states synthetic, privacy and non-advice boundaries", () => {
-  assert.match(component, /Synthetic newcomer profile/);
+test("states fictional, privacy and non-advice boundaries", () => {
+  assert.match(component, /Fictional newcomer profile/);
   assert.match(component, /not sent to an application backend or persisted/);
   assert.match(component, /does not provide legal advice/);
   assert.match(component, /Availability not checked/);
@@ -38,4 +38,5 @@ test("does not surround the demo with false live or conversion claims", () => {
   assert.match(page, /no government affiliation, provider network or institutional integration/i);
   assert.match(page, /No lead form, monitored mailbox, pilot or partnership workflow/i);
   assert.doesNotMatch(page, /partnerships@canpath\.ca|Personalized AI support|Discuss partnership|Show me/);
+  assert.doesNotMatch(`${page}\n${component}`, /prototype|synthetic|proposed/i);
 });

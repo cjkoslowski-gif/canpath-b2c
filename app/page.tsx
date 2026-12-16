@@ -14,7 +14,7 @@ const journeySteps = [
 
 const capabilities = [
   { tag: "Guidance concept", title: "Bounded guidance", text: "A future source-aware experience could explain general information in plain language without replacing official sources." },
-  { tag: "Progress concept", title: "Journey tracker", text: "A proposed view could organize user-entered milestones, tasks and important dates." },
+  { tag: "Progress concept", title: "Journey tracker", text: "A future view could organize user-entered milestones, tasks and important dates." },
   { tag: "Document concept", title: "Document organization", text: "Future private infrastructure would require reviewed storage, permissions, retention and security controls." },
   { tag: "Settlement concept", title: "Transparent routing", text: "A future service could explain why fictional or verified resources match user-selected needs." },
   { tag: "Opportunity concept", title: "Employment pathways", text: "Future tools could organize official credential and employment resources without promising outcomes." },
@@ -23,11 +23,11 @@ const capabilities = [
 
 const partnerGroups = [
   ["Government & agencies", "A potential delivery concept for authoritative programs and information; no affiliation or integration is represented."],
-  ["Immigration professionals", "A proposed journey layer that would preserve qualified legal and advisory expertise."],
+  ["Immigration professionals", "A future journey layer that would preserve qualified legal and advisory expertise."],
   ["Employers & educators", "A potential connection to reviewed credential, training and opportunity resources."],
   ["Banks & insurers", "A future category requiring eligibility, consent and commercial-disclosure controls."],
   ["Telecom & retail", "A future category requiring verified offers, pricing transparency and promotional labels."],
-  ["Community providers", "A proposed catalogue requiring provider verification, geography and capacity controls."],
+  ["Community providers", "A future catalogue requiring provider verification, geography and capacity controls."],
 ];
 
 function BrandMark() {
@@ -74,14 +74,14 @@ export default function Home() {
         <div className="heroGlow" aria-hidden="true" />
         <div className="shell heroGrid" id="main-content">
           <div className="heroCopy">
-            <p className="eyebrow">Newcomer journey product prototype</p>
+            <p className="eyebrow">Newcomer journey platform</p>
             <h1>One intelligent path from arrival to belonging.</h1>
             <p className="heroText">CanPath explores how immigration progress, documents, settlement resources and opportunity could connect in one clearer journey.</p>
             <div className="buttonRow">
               <a className="button buttonPrimary" href="#journey">Explore the journey</a>
               <a className="button buttonOutline" href="#partners">See the future ecosystem</a>
             </div>
-            <p className="microTrust"><span>●</span> Synthetic prototype · no live case, document, AI or provider services</p>
+            <p className="microTrust"><span>●</span> Demonstration · no live case, document, AI or provider services</p>
           </div>
           <div className="heroVisual" aria-label="A newcomer family beginning their journey in Canada">
             <Image src="/canpath-hero-family.jpg" alt="A family walking together through a modern Canadian city" fill sizes="(max-width: 820px) 100vw, 54vw" priority unoptimized />
@@ -97,7 +97,7 @@ export default function Home() {
           </div>
         </div>
         <div className="shell proofStrip" aria-label="CanPath platform highlights">
-          <div><strong>8</strong><span>Proposed journey model</span></div>
+          <div><strong>8</strong><span>Journey stages</span></div>
           <div><strong className="symbol">✦</strong><span>Bounded guidance concept</span></div>
           <div><strong className="symbol">◎</strong><span>Fictional resource demo</span></div>
         </div>
@@ -144,7 +144,7 @@ export default function Home() {
             <h2>A concept for source-aware, bounded guidance.</h2>
             <p>This simulated dashboard illustrates a future experience. No live AI, saved profile, case tracking, document upload or deadline service is running.</p>
             <ul className="checkList">
-              <li>Proposed plain-language explanations</li>
+              <li>Plain-language explanations</li>
               <li>Possible user-controlled task priorities</li>
               <li>Future document and reminder concepts</li>
               <li>Transparent fictional resource matching</li>
@@ -174,7 +174,7 @@ export default function Home() {
       <section className="section capabilitySection">
         <div className="shell">
           <div className="sectionHeading">
-            <p className="kicker">Proposed platform areas</p>
+            <p className="kicker">Platform areas</p>
             <h2>Concepts for the journey between immigration and belonging.</h2>
           </div>
           <div className="capabilityGrid">
@@ -192,12 +192,12 @@ export default function Home() {
         <div className="shell">
           <div className="sectionHeading centered narrow">
             <p className="kicker">The connected ecosystem</p>
-            <h2>A proposed ecosystem requiring verified relationships.</h2>
-            <p>These categories illustrate future possibilities. CanPath has no government affiliation, provider network or institutional integration represented by this prototype.</p>
+            <h2>An ecosystem direction requiring verified relationships.</h2>
+            <p>These categories illustrate future possibilities. CanPath has no government affiliation, provider network or institutional integration represented here.</p>
           </div>
           <div className="partnerGrid">
             {partnerGroups.map(([title, text], index) => (
-              <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p><a href="#trust" aria-label={`Review prototype boundaries for ${title}`}>Review boundaries <Arrow /></a></article>
+              <article key={title}><span>0{index + 1}</span><h3>{title}</h3><p>{text}</p><a href="#trust" aria-label={`Review boundaries for ${title}`}>Review boundaries <Arrow /></a></article>
             ))}
           </div>
         </div>
@@ -218,7 +218,7 @@ export default function Home() {
               <div><strong>Earlier signals</strong><span>Understand journey bottlenecks through privacy-conscious insights.</span></div>
               <div><strong>Connected outcomes</strong><span>Link settlement, employment and community support around user needs.</span></div>
             </div>
-            <a className="button buttonPrimary" href="#trust">Review the prototype boundaries</a>
+            <a className="button buttonPrimary" href="#trust">Review the boundaries</a>
           </div>
         </div>
       </section>
@@ -240,7 +240,7 @@ export default function Home() {
           <div>
             <p className="kicker">Built in Canada</p>
             <h2>A portfolio concept for a more connected path forward.</h2>
-            <p>CanPath is an Alula portfolio prototype exploring how complex newcomer journeys could become clearer and more connected.</p>
+            <p>CanPath is an Alula portfolio concept exploring how complex newcomer journeys could become clearer and more connected.</p>
           </div>
           <div className="leadership">
             <p className="leadershipLabel">Leadership</p>
@@ -252,14 +252,14 @@ export default function Home() {
 
       <section className="ctaSection" id="contact">
         <div className="shell ctaInner">
-          <div><p className="kicker light">Prototype review</p><h2>Help test the concept responsibly.</h2><p>No lead form, monitored mailbox, pilot or partnership workflow is connected to this prototype.</p></div>
+          <div><p className="kicker light">Concept review</p><h2>Help test the concept responsibly.</h2><p>No lead form, monitored mailbox, pilot or partnership workflow is connected here.</p></div>
           <div className="buttonRow"><a className="button buttonCoral" href="#fictional-referral">Try the fictional match</a><a className="button buttonGhost" href="#trust">Review boundaries</a></div>
         </div>
       </section>
 
       <footer>
         <div className="shell footerTop"><BrandMark /><p>One intelligent path from arrival to belonging.</p><nav aria-label="Footer navigation"><a href="#platform">Platform</a><a href="#partners">Partners</a><a href="#trust">Responsible AI</a><a href="#contact">Contact</a></nav></div>
-        <div className="shell footerBottom"><span>© {new Date().getFullYear()} CanPath prototype. Part of the Alula portfolio.</span><span>Prototype policies are not yet published. No personal data is requested.</span></div>
+        <div className="shell footerBottom"><span>© {new Date().getFullYear()} CanPath. Part of the Alula portfolio.</span><span>Policies for live services are not published. No personal data is requested.</span></div>
       </footer>
     </main>
   );
