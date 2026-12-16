@@ -29,5 +29,11 @@ test("renders development preview metadata", async () => {
     response.headers.get("content-type") ?? "",
     /^text\/html\b/i,
   );
-  assert.match(await response.text(), developmentPreviewMeta);
+  const html = await response.text();
+  assert.match(html, developmentPreviewMeta);
+  assert.match(html, /Chris Koslowski/);
+  assert.match(html, /Co-founder &amp; CEO/);
+  assert.match(html, /Lina Franco/);
+  assert.match(html, /Co-founder &amp; CSO · Chief Strategy Officer/);
+  assert.doesNotMatch(html, /Ayush Ranjan|Saksham Sharma|Proposed internal project roles|owner confirmation required|Proposed project lead|Proposed operations role|Proposed finance role|Proposed technology role/i);
 });

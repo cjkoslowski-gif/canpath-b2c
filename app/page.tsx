@@ -243,11 +243,9 @@ export default function Home() {
             <p>CanPath is an Alula portfolio prototype exploring how complex newcomer journeys could become clearer and more connected.</p>
           </div>
           <div className="leadership">
-            <p className="leadershipLabel">Proposed internal project roles · owner confirmation required</p>
-            <div><span>CK</span><p><strong>Chris Koslowski</strong><small>Proposed project lead</small></p></div>
-            <div><span>LF</span><p><strong>Lina Franco</strong><small>Proposed operations role</small></p></div>
-            <div><span>AR</span><p><strong>Ayush Ranjan</strong><small>Proposed finance role</small></p></div>
-            <div><span>SS</span><p><strong>Saksham Sharma</strong><small>Proposed technology role</small></p></div>
+            <p className="leadershipLabel">Leadership</p>
+            <div><span>CK</span><p><strong>Chris Koslowski</strong><small>Co-founder &amp; CEO</small></p></div>
+            <div><span>LF</span><p><strong>Lina Franco</strong><small>Co-founder &amp; CSO · Chief Strategy Officer</small></p></div>
           </div>
         </div>
       </section>
