@@ -36,4 +36,7 @@ test("renders development preview metadata", async () => {
   assert.match(html, /Lina Franco/);
   assert.match(html, /Co-founder &amp; CSO · Chief Strategy Officer/);
   assert.doesNotMatch(html, /Ayush Ranjan|Saksham Sharma|Proposed internal project roles|owner confirmation required|Proposed project lead|Proposed operations role|Proposed finance role|Proposed technology role/i);
+  assert.match(html, /property="og:image" content="https:\/\/canpath-b2c\.vercel\.app\/canpath-hero-family\.jpg\?v=20261216"/);
+  assert.match(html, /name="twitter:card" content="summary_large_image"/);
+  assert.match(html, /name="twitter:image" content="https:\/\/canpath-b2c\.vercel\.app\/canpath-hero-family\.jpg\?v=20261216"/);
 });
