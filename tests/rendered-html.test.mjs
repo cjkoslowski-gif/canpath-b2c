@@ -39,5 +39,6 @@ test("renders development preview metadata", async () => {
   assert.match(html, /property="og:image" content="https:\/\/canpath-b2c\.vercel\.app\/canpath-hero-family\.jpg\?v=20261216"/);
   assert.match(html, /name="twitter:card" content="summary_large_image"/);
   assert.match(html, /name="twitter:image" content="https:\/\/canpath-b2c\.vercel\.app\/canpath-hero-family\.jpg\?v=20261216"/);
+  assert.match(html, /canpath-river-logo-v2\.png/);
   assert.doesNotMatch(html, /prototype|synthetic|proposed/i);
 });

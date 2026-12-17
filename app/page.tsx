@@ -33,8 +33,14 @@ const partnerGroups = [
 function BrandMark() {
   return (
     <span className="brand" aria-label="CanPath home">
-      <span className="brandIcon" aria-hidden="true"><i /><i /><i /></span>
-      <span>CanPath</span>
+      <Image
+        className="brandLogo"
+        src="/canpath-river-logo-v2.png"
+        alt="CanPath"
+        width={1983}
+        height={793}
+        priority
+      />
     </span>
   );
 }
